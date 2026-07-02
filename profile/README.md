@@ -6,8 +6,9 @@ Open to everyone. Beginner or veteran, does not matter. If you want to learn, bu
 
 ## Projects
 
-- **cfgrip** — PE/ELF x86/x64 control flow graph extractor. Disassembles binaries, resolves indirect branches (GOT, jump tables, register tracing), outputs full CFG as JSON.
-  https://github.com/BinaryHardening/cfgrip
+| Project | Description |
+|---------|-------------|
+| [cfgrip](https://github.com/BinaryHardening/cfgrip) | PE/ELF x86/x64 control flow graph extractor. Disassembles binaries, resolves indirect branches (GOT, jump tables, register tracing), outputs full CFG as JSON. |
 
 More coming.
 

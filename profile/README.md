@@ -9,6 +9,7 @@ Open to everyone. Beginner or veteran, does not matter. If you want to learn, bu
 | Project | Description |
 |---------|-------------|
 | [cfgrip](https://github.com/BinaryHardening/cfgrip) | PE/ELF x86/x64 control flow graph extractor. Disassembles binaries, resolves indirect branches (GOT, jump tables, register tracing), outputs full CFG as JSON. |
+| [lzrc](https://github.com/BinaryHardening/lzrc) | C++23 post-quantum software protection library built on FIPS 203 ML-KEM-1024, HKDF-SHA-256, and ChaCha20-Poly1305. Envelopes, build-time string sealing, chunked payloads, sessions, CLI, and C/Rust/Go/C#/Python bindings. |
 
 More coming.
 
